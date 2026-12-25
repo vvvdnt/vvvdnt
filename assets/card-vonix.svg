@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230" fill="none">
+  <defs>
+    <radialGradient id="radarGlow" cx="31%" cy="77%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b0f16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="418.5" height="228.5" rx="12" fill="#0b0f16" stroke="#262e3a" stroke-width="1.5"/>
+  <rect x="1" y="1" width="418" height="228" rx="12" fill="url(#radarGlow)"/>
+
+  <rect x="18" y="16" width="384" height="24" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+  <circle cx="30" cy="28" r="3.5" fill="#3fb950"/>
+  <text x="40" y="31.5" fill="#e6edf3" font-family="Consolas, Menlo, Monaco, monospace" font-size="9.5" font-weight="600">VONIX · ESP32-S3 TDOA RADAR</text>
+  <text x="316" y="31.5" fill="#8b949e" font-family="Consolas, Menlo, Monaco, monospace" font-size="9">I2S · 48 kHz</text>
+
+  <path d="M 42 178 A 90 90 0 0 1 222 178" stroke="#30363d" stroke-width="1.3" fill="#0f141d"/>
+  <path d="M 72 178 A 60 60 0 0 1 192 178" stroke="#21262d" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+  <path d="M 102 178 A 30 30 0 0 1 162 178" stroke="#21262d" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+  <line x1="36" y1="178" x2="228" y2="178" stroke="#30363d" stroke-width="1.2"/>
+  <line x1="132" y1="178" x2="132" y2="88" stroke="#21262d" stroke-width="1"/>
+  <line x1="132" y1="178" x2="68.4" y2="114.4" stroke="#21262d" stroke-width="1"/>
+  <line x1="132" y1="178" x2="195.6" y2="114.4" stroke="#21262d" stroke-width="1"/>
+
+  <path d="M 132 178 L 165.7 94.6 A 90 90 0 0 1 192.2 111.1 Z" fill="#f59e0b" fill-opacity="0.18"/>
+  <line x1="132" y1="178" x2="179.7" y2="101.7" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="179.7" cy="101.7" r="4.5" fill="#fbbf24"/>
+  <circle cx="179.7" cy="101.7" r="9" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.2"/>
+  <circle cx="132" cy="178" r="4" fill="#f0f6fc"/>
+
+  <rect x="80" y="185" width="32" height="14" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9"/>
+  <text x="85" y="195" fill="#8b949e" font-family="Consolas, Menlo, Monaco, monospace" font-size="8">MIC L</text>
+  <rect x="152" y="185" width="32" height="14" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9"/>
+  <text x="157" y="195" fill="#8b949e" font-family="Consolas, Menlo, Monaco, monospace" font-size="8">MIC R</text>
+
+  <text x="127" y="81" fill="#8b949e" font-family="Consolas, Menlo, Monaco, monospace" font-size="8.5">0°</text>
+  <text x="24" y="174" fill="#6e7681" font-family="Consolas, Menlo, Monaco, monospace" font-size="8">-90°</text>
+  <text x="226" y="174" fill="#6e7681" font-family="Consolas, Menlo, Monaco, monospace" font-size="8">+90°</text>
+
+  <rect x="256" y="54" width="146" height="90" rx="8" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+  <text x="268" y="72" fill="#8b949e" font-family="Consolas, Menlo, Monaco, monospace" font-size="8.5">AZIMUTH LOCK</text>
+  <text x="268" y="96" fill="#f0f6fc" font-family="Consolas, Menlo, Monaco, monospace" font-size="22" font-weight="700">+32.4°</text>
+  <text x="268" y="116" fill="#8b949e" font-family="Consolas, Menlo, Monaco, monospace" font-size="9">TDOA: <tspan fill="#fbbf24">+142 us</tspan></text>
+  <text x="268" y="132" fill="#8b949e" font-family="Consolas, Menlo, Monaco, monospace" font-size="9">OLED: <tspan fill="#3fb950">SSD1306 OK</tspan></text>
+
+  <rect x="256" y="152" width="146" height="48" rx="8" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+  <polyline points="264.0,175.1 266.9,175.1 269.8,174.9 272.7,174.6 275.6,174.4 278.5,174.6 281.4,175.3 284.3,176.3 287.2,177.0 290.1,176.4 293.0,174.3 295.9,171.7 298.8,170.2 301.7,171.6 304.6,176.0 307.5,181.1 310.4,183.6 313.3,181.1 316.2,174.1 319.1,166.7 322.0,163.4 324.9,166.9 327.8,175.3 330.7,183.5 333.6,186.6 336.5,183.0 339.4,175.4 342.3,168.6 345.2,166.4 348.1,169.1 351.0,174.3 353.9,178.6 356.8,179.8 359.7,178.2 362.6,175.5 365.5,173.5 368.4,173.0 371.3,173.7 374.2,174.7 377.1,175.5 380.0,175.6 382.9,175.4 385.8,175.1 388.7,174.9" fill="none" stroke="#58a6ff" stroke-width="1.3" stroke-opacity="0.75"/>
+  <polyline points="264.0,175.0 266.9,174.8 269.8,174.7 272.7,174.7 275.6,175.0 278.5,175.6 281.4,176.2 284.3,176.2 287.2,175.2 290.1,173.4 293.0,171.8 295.9,171.7 298.8,174.1 301.7,178.2 304.6,181.6 307.5,181.5 310.4,177.1 313.3,170.2 316.2,165.0 319.1,165.3 322.0,171.5 324.9,180.3 327.8,186.3 330.7,185.8 333.6,179.2 336.5,170.7 339.4,165.4 342.3,166.1 345.2,171.4 348.1,177.6 351.0,181.0 353.9,180.5 356.8,177.3 359.7,173.9 362.6,172.2 365.5,172.5 368.4,173.9 371.3,175.3 374.2,176.0 377.1,175.9 380.0,175.4 382.9,174.9 385.8,174.7 388.7,174.8" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+</svg>
