@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vvvdnt.github.io"><img src="./assets/btn-web.svg" height="40" alt="vvvdnt.github.io" /></a>&nbsp;
+  <a href="[https://vvvdnt.github.io](https://vvvdnt.github.io/vektar-surgical-navigator/)"><img src="./assets/btn-web.svg" height="40" alt="vvvdnt.github.io" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/vvvdnt/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
   <a href="https://devpost.com/vedantkd2007"><img src="./assets/btn-devpost.svg" height="40" alt="Devpost" /></a>
 </p>
@@ -51,7 +51,7 @@ Currently focused on software engineering, applied AI agents, and clean, fast-sh
       <img src="./assets/icon-vegank.svg" width="36" height="36" alt="VEGANK" />
     </td>
     <td valign="middle">
-      <a href="https://github.com/vvvdnt/VEGANK"><strong>VEGANK</strong></a><br/>
+      <a href="https://vvvdnt.github.io/vektar-surgical-navigator/"><strong>VEKTAR</strong></a><br/>
       Physics-based Indian highway speed-trap corridor auditor using OpenStreetMap and elevation profiles to generate IRC:35-2015 perceptual calming blueprints and PWD cost PDFs.
     </td>
   </tr>
