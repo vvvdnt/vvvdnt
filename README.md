@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://vvvdnt.github.io](https://vvvdnt.github.io/vektar-surgical-navigator/)"><img src="./assets/btn-web.svg" height="40" alt="vvvdnt.github.io" /></a>&nbsp;
+  <a href="https://vvvdnt.github.io/vektar-surgical-navigator/"><img src="./assets/btn-web.svg" height="40" alt="vvvdnt.github.io" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/vvvdnt/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
   <a href="https://devpost.com/vedantkd2007"><img src="./assets/btn-devpost.svg" height="40" alt="Devpost" /></a>
 </p>
