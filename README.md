@@ -1,33 +1,33 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Vedant Divekar — Full-stack systems, AI workflows, and embedded DSP." />
+  <img src="./assets/hero.svg" width="100%" alt="Vedant Divekar — 6-DOF flight simulation, full-stack systems, and embedded DSP." />
 </p>
 
 <p align="center">
-  <a href="https://vvvdnt.github.io/vektar-surgical-navigator/"><img src="./assets/btn-web.svg" height="40" alt="vvvdnt.github.io" /></a>&nbsp;
+  <a href="https://vikrant.vvvdnt.workers.dev"><img src="./assets/btn-web.svg" height="40" alt="vikrant.vvvdnt.workers.dev" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/vvvdnt/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
   <a href="https://devpost.com/vedantkd2007"><img src="./assets/btn-devpost.svg" height="40" alt="Devpost" /></a>
 </p>
 
 <br/>
 
-I'm Vedant, a B.Tech CSBS undergraduate at RAIT, D. Y. Patil University in Navi Mumbai. I ship full-stack software, autonomous AI workflows, and embedded hardware end to end—from browser-native computer vision and highway physics auditors to real-time ESP32 acoustic radar.
+I'm Vedant, a B.Tech CSBS undergraduate at RAIT, D. Y. Patil University in Navi Mumbai. I ship full-stack systems, real-time physics simulations, and embedded hardware end to end—from a 6-DOF naval carrier recovery simulator and highway speed-trap auditors to ESP32 acoustic radar.
 
-Currently focused on software engineering, applied AI agents, and clean, fast-shipping systems.
+Currently focused on software engineering, real-time simulation &amp; control, and fast-shipping systems.
 
 ## Featured
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/vvvdnt/ForgeX">
-        <img src="./assets/card-forgex.svg" width="100%" alt="ForgeX" />
+      <a href="https://github.com/vvvdnt/VRODH">
+        <img src="./assets/card-vrodh.svg" width="100%" alt="VRODH" />
       </a>
       <br/><br/>
-      <strong><a href="https://github.com/vvvdnt/ForgeX">ForgeX</a></strong>
+      <strong><a href="https://github.com/vvvdnt/VRODH">VRODH</a></strong>
       <br/><br/>
-      An autonomous AI developer workflow platform built for the 72-hour Agentware Hackathon. Orchestrates five specialized agents across issue triage, patch generation, and GitHub PR workflows via FastAPI and Groq.
+      Real-time 6-DOF STOBAR carrier recovery simulator onto an INS Vikrant-class pitching deck. Pairs a 60 Hz JSBSim + FastAPI core and perspective Canvas HUD/IFLOLS with a 300-run predictive ACLS benchmark achieving 100% Wire #2/#3 capture in Sea State 5 (-76.6% touchdown dispersion).
       <br/><br/>
-      <sub>React · TypeScript · Vite · FastAPI · SQLite · Groq API · GitHub API</sub>
+      <sub>Python · JSBSim · FastAPI · WebSockets · React · TypeScript · HTML5 Canvas</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/vvvdnt/Vonix">
@@ -57,6 +57,15 @@ Currently focused on software engineering, applied AI agents, and clean, fast-sh
   </tr>
   <tr>
     <td width="48" align="center" valign="middle">
+      <img src="./assets/icon-forgex.svg" width="36" height="36" alt="ForgeX" />
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/vvvdnt/ForgeX"><strong>ForgeX</strong></a><br/>
+      Autonomous AI developer workflow platform built for the 72-hour Agentware Hackathon, orchestrating specialized agents across issue triage, patch generation, and GitHub PR workflows via FastAPI and the GitHub REST API.
+    </td>
+  </tr>
+  <tr>
+    <td width="48" align="center" valign="middle">
       <img src="./assets/icon-monetra.svg" width="36" height="36" alt="Monetra" />
     </td>
     <td valign="middle">
@@ -82,6 +91,15 @@ Currently focused on software engineering, applied AI agents, and clean, fast-sh
       Production-ready dark monochrome e-commerce frontend with live catalog filtering, React Router v6, and Context API state persistence.
     </td>
   </tr>
+  <tr>
+    <td width="48" align="center" valign="middle">
+      <img src="./assets/icon-vikrant.svg" width="36" height="36" alt="Vikrant" />
+    </td>
+    <td valign="middle">
+      <a href="https://vikrant.vvvdnt.workers.dev"><strong>Vikrant</strong></a><br/>
+      Serverless dark-mode cloud resume and live repository showcase deployed on Cloudflare Workers with D1 telemetry, Terraform IaC, and GitHub Actions CI/CD.
+    </td>
+  </tr>
 </table>
 
 ## Stack
@@ -90,8 +108,8 @@ Systems first—I pick the tool that ships clean and fast.
 
 <table>
   <tr>
-    <td width="160"><strong>Languages</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,html,css&theme=dark" height="36" alt="Python, TypeScript, JavaScript, C++, C, HTML, CSS" /></td>
+    <td width="170"><strong>Languages</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=py,ts,js,cpp,html,css&theme=dark" height="36" alt="Python, TypeScript, JavaScript, C++, HTML, CSS" /></td>
   </tr>
   <tr>
     <td><strong>Frontend</strong></td>
@@ -102,15 +120,15 @@ Systems first—I pick the tool that ships clean and fast.
     <td><img src="https://skillicons.dev/icons?i=fastapi,sqlite&theme=dark" height="36" alt="FastAPI, SQLite" /></td>
   </tr>
   <tr>
-    <td><strong>Tools &amp; Cloud</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws&theme=dark" height="36" alt="Git, GitHub, VS Code, Vercel, AWS" /></td>
+    <td><strong>Cloud &amp; Tools</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=cloudflare,terraform,git,github,vscode,vercel,aws&theme=dark" height="36" alt="Cloudflare, Terraform, Git, GitHub, VS Code, Vercel, AWS" /></td>
   </tr>
   <tr>
-    <td><strong>Embedded &amp; Vision</strong></td>
-    <td>ESP32-S3 (ESP-IDF 6.x), I2S DSP, Wokwi HIL, MediaPipe, Leaflet</td>
+    <td><strong>Simulation &amp; Embedded</strong></td>
+    <td>JSBSim (6-DOF), NumPy, SciPy, WebSockets, HTML5 Canvas, ESP32-S3 (ESP-IDF 6.x), I2S DSP, MediaPipe, Leaflet</td>
   </tr>
 </table>
 
 ## Work with me
 
-Open to software engineering &amp; founding-engineer internships or shipping ambitious builds. Reach out on <a href="https://www.linkedin.com/in/vvvdnt/">LinkedIn</a>.
+Open to software engineering, simulation, &amp; founding-engineer internships or shipping ambitious builds. Explore my cloud resume at <a href="https://vikrant.vvvdnt.workers.dev">vikrant.vvvdnt.workers.dev</a> or reach out on <a href="https://www.linkedin.com/in/vvvdnt/">LinkedIn</a>.

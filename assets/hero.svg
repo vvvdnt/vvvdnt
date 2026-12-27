@@ -14,7 +14,7 @@
 
   <text x="52" y="100" fill="#f0f6fc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-2">Vedant</text>
   <text x="52" y="156" fill="#f0f6fc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-2">Divekar</text>
-  <text x="54" y="196" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Full-stack systems, AI workflows, and embedded DSP.</text>
+  <text x="54" y="196" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">6-DOF flight simulation, full-stack systems, and embedded DSP.</text>
 
   <g>
         <polygon points="675.1,106.5 695.0,118.0 695.0,141.0 675.1,129.5" fill="#141b24" stroke="#30363d" stroke-width="0.8" stroke-linejoin="round"/>
